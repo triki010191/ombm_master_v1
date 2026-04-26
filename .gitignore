@@ -1,0 +1,30 @@
+# CodeIgniter
+application/cache/*
+!application/cache/.htaccess
+!application/cache/index.html
+application/logs/*
+!application/logs/index.html
+application/sessions/*
+!application/sessions/.htaccess
+
+# PHPExcel / temp
+application/cache/phpexcel/
+*.xlsx~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Env lokal (jika nanti dipakai)
+.env
+.env.*
+
+# Cursor (lokal, tidak perlu di repo)
+.cursor/
